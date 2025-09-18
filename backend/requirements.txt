@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+SQLAlchemy>=1.4
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+mysqlclient  # or pymysql (if using pymysql, use 'pymysql' and change engine string)
+alembic      # optional, only if you want migrations
+python-dotenv
